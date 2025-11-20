@@ -1,0 +1,58 @@
+🟢 STEP 1 — VS Code kholna
+
+Bas folder open karo:
+
+File → Open Folder → Poverty Prediction Project → Code
+
+🟢 STEP 2 — Terminal open karo (Ctrl + `)
+🟢 STEP 3 — Sahi folder me aao
+
+If terminal kisi aur path me khula hua ho, to ye command chalana:
+
+cd "C:\Users\divya\Desktop\Poverty Prediction Project\Code"
+
+🟢 STEP 4 — Virtual Environment activate karo (venv310)
+
+Tum abhi venv310 use kar rahe ho, so run:
+
+.\venv310\Scripts\activate
+
+
+Activate hote hi left side me ye dikhega:
+
+(venv310)
+
+
+Agar ye nahi dikha → project run nahi hoga.
+
+🟢 STEP 5 — App run karo
+python app.py
+
+
+Bas. Project chal gaya.
+Browser me jao:
+
+👉 http://127.0.0.1:5000
+
+🟢 STEP 6 — Login credentials
+username: admin
+password: admin
+
+💥 Bas ye 3 commands yaad rakho (super short version):
+cd "C:\Users\divya\Desktop\Poverty Prediction Project\Code"
+.\venv310\Scripts\activate
+python app.py
+
+❤️ Agar chaho to main isi project ke liye ek RUN.BAT file bana doon
+
+Jise double-click karte hi:
+
+activate
+
+run server
+
+browser open
+
+Sab automatically ho jayega!
+
+Chahiye kya?

@@ -1,0 +1,8 @@
+/.venv/
+/Code/venv310/
+/Code/model/
+/Code/static/images/
+*.hdf5
+*.dll
+*.pyd
+*.pb
