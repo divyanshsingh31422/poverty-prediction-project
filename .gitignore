@@ -6,3 +6,8 @@
 *.dll
 *.pyd
 *.pb
+.venv
+venv310
+__pycache__/
+.vscode/
+
